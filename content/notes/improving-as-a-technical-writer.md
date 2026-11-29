@@ -83,6 +83,8 @@ Ready to improve? Good! Here is a list of resources I've come across over the ye
 * The Golden Rule for Becoming a Better Writer: https://nappertime.com/the-golden-rule-of-becoming-a-better-writer
 * How To Write With An LLM: https://sockpuppet.org/blog/2026/09/17/how-to-write-with-an-llm
 * Anti-Patterns in Software Blogging: https://refactoringenglish.com/blog/anti-patterns-software-blogging
+* Techniques for Improving Your Technical Writing: https://blog.colinbreck.com/techniques-for-improving-your-technical-writing/
+* I Don't Want to Read What You Didn't Write: https://blog.colinbreck.com/i-dont-want-to-read-what-you-didnt-write
 
 Now, here are some resources which I have not read/vetted yet, but I've seen recommended by people I trust:
 
