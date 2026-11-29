@@ -227,9 +227,9 @@ header {
   background: linear-gradient(90deg, #3f3cff 30%, #f8a9d8 90%, #ffdcd1);
   color: #2b29c8;
 }
-.home a.rustcrypto {
-  background: #222;
-  color: #222;
+
+.rss-link {
+  text-align: center;
 }
 
 p.social {
