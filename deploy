@@ -1,6 +1,6 @@
 #!/bin/bash
 echo 'Generating files...'
-hugo
+hugo --cleanDestinationDir
 echo 'Fixing index pages'
 mv public/notes.html public/notes/index.html
 mv public/labs.html public/labs/index.html
